@@ -1,0 +1,12 @@
+# 默认模型：千问云平台 (阿里云百炼 DashScope) 自定义端点，OpenAI 兼容
+# - key 从环境变量 OPENAI_API_KEY 读取（不写入此文件，随源码走的只有结构）
+# - base_url 走 DashScope 兼容端点（由 OPENAI_BASE_URL 提供）
+model:
+  provider: custom
+  default: qwen3-32b
+
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
